@@ -18,9 +18,9 @@ OCENY = ["pozytywny", "neutralny", "negatywny"]
 SPOLKI = {
     "PKN": ("Orlen", r"\borlen"),
     "PKO": ("PKO BP", r"\bpko\b"),
-    "PZU": ("PZU", r"\bpzu\b"),
+    "PEO": ("Pekao", r"\bpekao\b"),
+    "PGE": ("PGE", r"\bpge\b"),
     "KGH": ("KGHM", r"\bkghm"),
-    "CDR": ("CD Projekt", r"\bcd projekt"),
 }
 TEST_BLEDU = os.environ.get("TEST_BLEDU") == "true"
 
